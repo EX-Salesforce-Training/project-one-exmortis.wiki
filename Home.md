@@ -1,6 +1,3 @@
 Welcome to the project-one-exmortis wiki!
 
-Vincent 
-Caleb
-Carl 
-Naima
+Members: Vincent, Caleb, and Carl
